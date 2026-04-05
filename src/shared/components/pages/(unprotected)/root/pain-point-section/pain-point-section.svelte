@@ -10,98 +10,100 @@
 
 	// COMPONENTS
 	import QualityImage from '@/shared/components/ui/quality-image/quality-image.svelte';
-	import { Separator } from '@/shared/components/ui/separator';
 
 	// DATA
 	import PainPointSectionItem from './pain-point-section-item.svelte';
 
 	let painPointsVisible = $state(false);
 	let reduceMotion = $state(false);
+	let scatterLayout = $state(false);
 	let painPointsSection: HTMLElement | undefined = $state();
 
 	onMount(() => {
 		reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-		const reveal = () => {
-			painPointsVisible = true;
-		};
+		const mqScatter = window.matchMedia('(min-width: 860px)');
+		scatterLayout = mqScatter.matches;
+		const onScatterChange = () => { scatterLayout = mqScatter.matches; };
+		mqScatter.addEventListener('change', onScatterChange);
 
-		if (reduceMotion) {
-			reveal();
-			return;
-		}
+		const reveal = () => { painPointsVisible = true; };
+		const cleanupScatter = () => mqScatter.removeEventListener('change', onScatterChange);
+
+		if (reduceMotion) { reveal(); return cleanupScatter; }
 
 		const el = painPointsSection;
-		if (!el) {
-			reveal();
-			return;
-		}
+		if (!el) { reveal(); return cleanupScatter; }
 
-		return useIntersectionObserver(el, reveal, { threshold: 0.2 });
+		const cleanupObserver = useIntersectionObserver(el, reveal, { threshold: 0.15 });
+		return () => { cleanupScatter(); cleanupObserver(); };
 	});
 </script>
 
 <section
 	bind:this={painPointsSection}
 	id="pain-points"
-	class="relative overflow-hidden border-b border-background/10 bg-foreground py-20 sm:py-28"
+	class="pain-points-section relative overflow-hidden border-b border-white/5 bg-foreground py-24 sm:py-32"
 	aria-labelledby="pain-points-heading"
 >
-	<!-- BACKGROUND (full bleed, already has 80% dark overlay so detail doesn't matter much)
-		Best: an everyday relatable scene — someone on their phone scrolling jobs,
-		sitting at a dull desk, or just a blurred city street.
-		It just needs mood/texture, not clarity. Even a teammate photo works fine here
-		since it'll be barely visible under the overlay. -->
+	<!-- Background image -->
 	<QualityImage
 		src={PAIN_POINT_1_IMAGE}
 		alt=""
 		aria-hidden="true"
-		class="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover opacity-40"
+		class="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover opacity-20"
 		loading="lazy"
 		decoding="async"
 	/>
-	<div class="absolute inset-0 z-1 bg-foreground/80" aria-hidden="true"></div>
+	<!-- Gradient overlay — darkest at top, softens at bottom so CTA section breathes -->
+	<div class="absolute inset-0 z-1 bg-linear-to-b from-foreground/95 via-foreground/85 to-foreground/92" aria-hidden="true"></div>
+	<!-- Subtle noise grain for texture -->
+	<div class="grain-overlay absolute inset-0 z-2 opacity-[0.035]" aria-hidden="true"></div>
 
 	<div class="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-		<h2
-			id="pain-points-heading"
-			class="relative z-10 mb-10 text-center text-3xl font-semibold tracking-tight text-balance text-background sm:mb-12 sm:text-4xl"
-		>
-			Sound familiar?
-		</h2>
 
+		<!-- Heading -->
+		<div class="mb-14 text-center sm:mb-16">
+			<p class="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-primary/70">Be honest</p>
+			<h2
+				id="pain-points-heading"
+				class="text-4xl font-bold tracking-tight text-balance text-background sm:text-5xl lg:text-6xl"
+			>
+				Sound familiar?
+			</h2>
+		</div>
+
+		<!-- Cards scatter / stack -->
 		<div
-			class="relative mx-auto w-full max-w-4xl overflow-hidden pb-0 min-h-[min(36vh,18rem)] sm:min-h-80 lg:max-w-5xl lg:min-h-88 lg:pb-1"
+			class:scatter={scatterLayout}
+			class="cards-container relative mx-auto w-full"
 			role="list"
 			aria-label="Reasons this might sound familiar"
 		>
 			{#if painPointsVisible}
-				<PainPointSectionItem reduceMotion={reduceMotion} />
+				<PainPointSectionItem {reduceMotion} {scatterLayout} />
 			{/if}
 		</div>
 
-		<div
-			class="relative z-10 mx-auto -mt-10 max-w-3xl space-y-2 pt-2 text-center sm:-mt-12 sm:space-y-3 sm:pt-3"
-		>
-			<Separator decorative class="bg-background/10" />
-			<p class="text-xl font-semibold tracking-tight text-background sm:text-2xl">
-				That's exactly <span class="font-bold text-primary">who we're looking for</span>.
+		<!-- CTA block -->
+		<div class="cta-block relative z-10 mx-auto mt-16 max-w-2xl text-center sm:mt-20">
+			<!-- Orange glowing rule -->
+			<div class="glow-rule mx-auto mb-8 h-px w-24 bg-primary" aria-hidden="true"></div>
+
+			<p class="text-2xl font-bold tracking-tight text-balance text-background sm:text-3xl">
+				That's exactly <span class="text-primary">who we're looking for</span>.
 			</p>
-			<p class="text-lg leading-relaxed text-background sm:text-xl">
+			<p class="mt-4 text-lg leading-relaxed text-background/75 sm:text-xl">
 				We built this for people who
-				<span class="font-bold text-primary">want more — and are done waiting for permission to go get it</span>.
+				<span class="font-semibold text-primary">want more — and are done waiting for permission to go get it</span>.
 			</p>
-			<p class="text-sm leading-relaxed text-background/50 sm:text-base">
+			<p class="mt-5 text-sm text-background/35 sm:text-base">
 				No experience needed. Full training. Real field sales &amp; marketing careers.
 			</p>
 		</div>
 
-		<!-- CLOSING FIGURE (aspect 2/1, taller max-height — below the "who we're looking for" copy)
-			Best: the most energetic team photo you have — smiling, confident, 
-			maybe outdoors or at an event. This sits right above the fold break
-			so it's the emotional payoff after all the pain point copy.
-			This is the "that could be you" moment. Make it count. -->
-		<figure class="mt-12 overflow-hidden rounded-lg border border-background/10 sm:mt-14">
+		<!-- Team photo payoff -->
+		<figure class="mt-16 overflow-hidden rounded-xl border border-white/10 shadow-2xl sm:mt-20">
 			<QualityImage
 				src={PAIN_POINT_2_IMAGE}
 				alt=""
@@ -113,3 +115,39 @@
 		</figure>
 	</div>
 </section>
+
+<style>
+	/* Grain overlay using SVG turbulence filter */
+	.grain-overlay {
+		background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+		background-repeat: repeat;
+		background-size: 180px 180px;
+		pointer-events: none;
+	}
+
+	/* Scatter layout container gives the positioned children room */
+	.cards-container.scatter {
+		min-height: 340px;
+		max-width: 900px;
+	}
+
+	@media (min-width: 1024px) {
+		.cards-container.scatter {
+			min-height: 380px;
+			max-width: 1060px;
+		}
+	}
+
+	/* Stacked (mobile) layout */
+	.cards-container:not(.scatter) {
+		display: flex;
+		flex-direction: column;
+		gap: 1rem;
+		max-width: 540px;
+	}
+
+	/* Glowing orange rule */
+	.glow-rule {
+		box-shadow: 0 0 18px 4px color-mix(in oklch, var(--primary) 60%, transparent);
+	}
+</style>

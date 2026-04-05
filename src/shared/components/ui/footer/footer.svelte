@@ -16,7 +16,7 @@
 	<div class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
 		<div class="grid gap-10 md:grid-cols-3 md:gap-8">
 			<div>
-				<Logo />
+				<Logo variant="on-dark" />
 				<p class="mt-3 max-w-xs text-sm leading-relaxed text-background/70">
 					Building careers. Developing people. Changing lives.
 				</p>

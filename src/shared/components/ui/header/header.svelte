@@ -1,4 +1,7 @@
 <script lang="ts">
+	// SVELTEKIT IMPORTS
+	import { resolve } from '$app/paths';
+	
 	// CONFIG
 	import { PAGE_ENDPOINTS } from '@/shared/constants';
 
@@ -16,30 +19,35 @@
 
 <header
 	class={isFloating
-		? 'fixed top-0 right-0 left-0 z-50 px-4 pt-4'
-		: 'sticky top-0 z-50 w-full border-b border-border bg-background/95 backdrop-blur-sm'}
+		? 'fixed top-0 right-0 left-0 z-50 min-w-0 overflow-x-clip px-4 pt-4'
+		: 'sticky top-0 z-50 w-full min-w-0 overflow-x-clip border-b border-border bg-background/95 backdrop-blur-sm'}
 	aria-label="Site header"
 >
 	<nav
 		class={isFloating
-			? 'mx-auto max-w-7xl rounded-lg border border-border/60 bg-background/80 px-6 py-0 shadow-[0_10px_50px_oklch(0_0_0/0.08)] backdrop-blur-md lg:px-8'
-			: 'mx-auto max-w-7xl border-0 bg-transparent px-6 py-0 shadow-none lg:px-8'}
+			? 'mx-auto max-w-7xl min-w-0 rounded-lg border border-border/60 bg-background/80 px-6 py-0 shadow-[0_10px_50px_oklch(0_0_0/0.08)] backdrop-blur-md lg:px-8'
+			: 'mx-auto max-w-7xl min-w-0 border-0 bg-transparent px-6 py-0 shadow-none lg:px-8'}
 		aria-label="Primary"
 	>
-		<div class="flex h-[68px] items-center justify-between">
-			<HeaderMobileButton />
+		<div
+			class="flex h-[68px] min-w-0 items-center justify-between gap-3 lg:justify-start lg:gap-8"
+		>
+			<div class="flex shrink-0 items-center">
+				<Logo
+					imgClass="h-11 w-auto max-[380px]:h-12 sm:h-10 lg:h-11"
+				/>
+			</div>
 
 			<HeaderNavigation />
 
-			<Logo />
-
-			<div class="flex items-center gap-4">
+			<div class="flex shrink-0 items-center justify-end gap-3 sm:gap-4">
 				<a
-					href={PAGE_ENDPOINTS.CONTACT}
+					href={resolve(PAGE_ENDPOINTS.CONTACT)}
 					class="hidden h-9 items-center justify-center rounded-sm bg-primary px-6 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring sm:inline-flex"
 				>
 					See If You Qualify
 				</a>
+				<HeaderMobileButton />
 			</div>
 		</div>
 

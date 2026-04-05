@@ -3,7 +3,7 @@
 	import { mobileLinks } from './header.svelte.ts';
 </script>
 
-<div class="hidden items-center gap-8 lg:flex">
+<div class="hidden min-w-0 flex-1 items-center justify-center gap-8 lg:flex">
 	{#each mobileLinks as link (link.href)}
 		<a
 			href={link.href}
