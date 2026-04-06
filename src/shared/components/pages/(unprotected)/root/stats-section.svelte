@@ -73,7 +73,7 @@
 
 <section
 	id="stats"
-	class="border-b border-background/10 bg-foreground py-12 text-background"
+	class="border-b border-background/10 bg-foreground py-6 text-background md:py-10 lg:py-12"
 	aria-label="Company highlights"
 >
 	<div
@@ -89,22 +89,24 @@
 				/>
 			{/if}
 			<div
-				class="flex flex-1 flex-col items-center py-8 text-center first:pt-0 last:pb-0 md:py-0 md:first:pl-0 md:last:pr-0 {i >
+				class="flex flex-1 flex-col items-center py-3 text-center first:pt-0 last:pb-0 md:py-0 md:first:pl-0 md:last:pr-0 {i >
 				0
 					? 'md:pl-6'
 					: ''} {i < stats.length - 1 ? 'md:pr-6' : ''}"
 			>
 				{#if item.kind === 'count'}
-					<p class="text-3xl font-semibold tracking-tight text-primary tabular-nums sm:text-4xl">
+					<p
+						class="text-2xl font-semibold tracking-tight text-primary tabular-nums sm:text-3xl md:text-4xl"
+					>
 						{counts[item.countIdx]}{item.suffix}
 					</p>
 				{:else}
-					<p class="text-3xl font-semibold tracking-tight text-primary sm:text-4xl">
+					<p class="text-2xl font-semibold tracking-tight text-primary sm:text-3xl md:text-4xl">
 						{item.headline}
 					</p>
 				{/if}
 				<p
-					class="mt-2 text-xs font-medium tracking-wider text-background/60 uppercase sm:text-sm dark:text-muted-foreground"
+					class="mt-1 text-xs font-medium tracking-wider text-background/60 uppercase sm:mt-2 sm:text-sm dark:text-muted-foreground"
 				>
 					{item.line1}
 				</p>

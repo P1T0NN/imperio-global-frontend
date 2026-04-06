@@ -26,4 +26,4 @@ export const HOW_IT_WORKS_1_IMAGE = '/root/opt/how-it-works-1-1280w.webp';
 export const HOW_IT_WORKS_2_IMAGE = '/root/opt/how-it-works-2-1280w.webp';
 export const TESTIMONIALS_1_IMAGE = '/testimonials/opt/maya-testimonial-1280w.webp';
 export const TESTIMONIALS_2_IMAGE = '/testimonials/opt/rasheed-testimonial-1280w.webp';
-export const TESTIMONIALS_3_IMAGE = '/root/testimonials/sofia.jpg';
+export const TESTIMONIALS_3_IMAGE = '/testimonials/opt/muhammednur-testimonial-1280w.webp';

@@ -1,5 +1,9 @@
 // CONFIG
-import { TESTIMONIALS_1_IMAGE, TESTIMONIALS_2_IMAGE, TESTIMONIALS_3_IMAGE } from '@/shared/constants';
+import {
+	TESTIMONIALS_1_IMAGE,
+	TESTIMONIALS_2_IMAGE,
+	TESTIMONIALS_3_IMAGE,
+} from '@/shared/constants';
 
 export const testimonialsData = [
 	{
@@ -16,8 +20,8 @@ export const testimonialsData = [
 	},
 	{
 		quote:
-			'The training was unlike anything I expected. Hands-on, practical, and the people around you push you to be better every single day.',
-		name: 'Sofia M.',
+			"Working at Imperio Global has been a fun and rewarding experience. The energy, team competitions, and celebrating wins together make every day exciting. It's great being part of a team that works hard, supports each other, and still knows how to have fun while growing.",
+		name: 'Muhammadnur',
 		image: TESTIMONIALS_3_IMAGE,
 	}
 ];
