@@ -10,7 +10,7 @@
 </script>
 
 <svelte:head>
-	<link rel="icon" type="image/svg+xml" href="/logo/logo.png" sizes="any" />
+	<link rel="icon" type="image/svg+xml" href="/logo/opt/logo-1280w.webp" sizes="any" />
 </svelte:head>
 
 <Header />

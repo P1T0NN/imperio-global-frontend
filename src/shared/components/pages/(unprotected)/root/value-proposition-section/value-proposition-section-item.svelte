@@ -21,7 +21,7 @@
         ></div>
 
         <span
-            class="pointer-events-none absolute -bottom-0.5 -left-0.5 z-0 select-none text-[clamp(5rem,14vw,10rem)] leading-none font-bold tracking-tighter text-primary/10"
+            class="pointer-events-none absolute -bottom-0.5 -left-0.5 z-0 select-none text-8xl leading-none font-bold tracking-tighter text-primary/10 sm:text-9xl"
             aria-hidden="true">{valueProposition.step}</span>
 
         <div
@@ -40,7 +40,7 @@
             {/if}
             {#if valueProposition.kicker}
                 <p
-                    class="m-0 text-[0.625rem] leading-snug font-semibold tracking-[0.18em] text-background/30 uppercase"
+                    class="m-0 text-xs leading-snug font-semibold tracking-[0.18em] text-background/30 uppercase"
                 >
                     {valueProposition.kicker}
                 </p>
@@ -51,12 +51,12 @@
             class="relative z-10 flex min-w-0 flex-col gap-4 min-[800px]:[grid-area:content]"
         >
             <h3
-                class="m-0 text-balance text-[clamp(1.125rem,2.2vw,1.5rem)] leading-tight font-semibold tracking-tight text-background"
+                class="m-0 text-balance text-lg leading-tight font-semibold tracking-tight text-background md:text-xl lg:text-2xl"
             >
                 {valueProposition.title}
             </h3>
             <p
-                class="m-0 max-w-[52ch] text-pretty text-[0.9375rem] leading-relaxed text-background/50"
+                class="m-0 max-w-[52ch] text-pretty text-sm leading-relaxed text-background/50"
             >
                 {valueProposition.body}
             </p>
@@ -68,12 +68,12 @@
                 : 'min-[800px]:items-end min-[800px]:text-right'}"
         >
             <p
-                class="m-0 text-[clamp(1.75rem,3.5vw,2.5rem)] leading-none font-semibold tracking-tight text-primary"
+                class="m-0 text-3xl leading-none font-semibold tracking-tight text-primary lg:text-4xl"
             >
                 {valueProposition.stat}
             </p>
             <p
-                class="m-0 max-w-[18ch] text-[0.6875rem] leading-snug font-medium tracking-[0.08em] text-background/30 uppercase {flip
+                class="m-0 max-w-[18ch] text-xs leading-snug font-medium tracking-[0.08em] text-background/30 uppercase {flip
                     ? 'min-[800px]:max-w-[18ch]'
                     : 'min-[800px]:max-w-[22ch]'}"
             >

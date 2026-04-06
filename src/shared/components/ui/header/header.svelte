@@ -32,9 +32,11 @@
 		<div
 			class="flex h-[68px] min-w-0 items-center justify-between gap-3 lg:justify-start lg:gap-8"
 		>
-			<div class="flex shrink-0 items-center">
+			<div
+				class="flex min-w-0 flex-1 items-center gap-0 pr-2 lg:flex-initial lg:shrink-0 lg:pr-0"
+			>
 				<Logo
-					imgClass="h-11 w-auto max-[380px]:h-12 sm:h-10 lg:h-11"
+					class="h-11 w-auto max-h-[68px] shrink-0 object-contain object-left"
 				/>
 			</div>
 

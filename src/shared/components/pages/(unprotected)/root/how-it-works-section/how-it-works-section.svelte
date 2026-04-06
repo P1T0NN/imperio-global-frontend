@@ -50,12 +50,12 @@
 
 	<div class="relative z-10 mx-auto max-w-[1200px] px-5 sm:px-8 lg:px-10">
 		<header class="mb-[clamp(3rem,7vw,5rem)]">
-			<p class="mb-5 text-[0.6875rem] font-semibold tracking-[0.22em] text-primary uppercase">
+			<p class="mb-5 text-xs font-semibold tracking-[0.22em] text-primary uppercase">
 				The process
 			</p>
 			<h2
 				id="hiw-heading"
-				class="m-0 text-balance text-[clamp(2.25rem,5.5vw,4.25rem)] font-semibold leading-[1.08] tracking-tight text-background dark:text-foreground"
+				class="m-0 text-balance text-4xl font-semibold leading-tight tracking-tight text-background sm:text-5xl lg:text-6xl dark:text-foreground"
 			>
 				Three steps.<br />
 				<em class="font-medium text-primary italic">That's all it takes.</em>
@@ -71,7 +71,7 @@
 				src={HOW_IT_WORKS_1_IMAGE}
 				alt=""
 				aria-hidden="true"
-				class="aspect-21/9 w-full object-cover object-[50%_30%]"
+				class="aspect-21/9 w-full object-cover object-[50%_60%]"
 				loading="lazy"
 				decoding="async"
 			/>
@@ -118,7 +118,7 @@
 			class:visible
 		>
 			<p
-				class="m-0 text-[0.8125rem] font-medium tracking-[0.06em] text-background/30 uppercase dark:text-foreground/50"
+				class="m-0 text-xs font-medium tracking-[0.06em] text-background/30 uppercase dark:text-foreground/50"
 			>
 				No experience required. Just the drive.
 			</p>

@@ -1,4 +1,5 @@
 <script lang="ts">
+	// COMPONENTS
 	import { Button } from '@/shared/components/ui/button';
 	import QualityImage from '@/shared/components/ui/quality-image/quality-image.svelte';
 </script>
@@ -27,7 +28,7 @@
 
 				<h1
 					id="hero-heading"
-					class="text-4xl leading-[1.08] font-semibold tracking-tight text-balance text-foreground sm:text-5xl lg:text-[3.25rem]"
+					class="text-4xl leading-tight font-semibold tracking-tight text-balance text-foreground sm:text-5xl lg:text-6xl"
 				>
 					Start with Zero Experience. Leave with a Career.
 				</h1>
@@ -42,6 +43,7 @@
 				<Button href="#contact" class="h-12 rounded-sm px-8 text-sm font-semibold">
 					See If You Qualify
 				</Button>
+
 				<Button
 					variant="outline"
 					href="#how-it-works"

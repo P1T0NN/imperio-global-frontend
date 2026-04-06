@@ -23,7 +23,7 @@
 			class="m-0 flex flex-col gap-7 py-[clamp(2rem,4.5vw,3rem)] min-[820px]:flex-row min-[820px]:items-center min-[820px]:gap-[clamp(3rem,6vw,6rem)]"
 		>
 			<blockquote
-				class="m-0 min-w-0 flex-1 border-l-2 border-primary/55 pl-6 text-background [&_p]:m-0 [&_p]:text-pretty [&_p]:text-[clamp(1.125rem,2.4vw,1.6rem)] [&_p]:leading-[1.55] [&_p]:font-normal [&_p]:tracking-tight [&_p+p]:mt-4"
+				class="m-0 min-w-0 flex-1 border-l-2 border-primary/55 pl-6 text-background [&_p]:m-0 [&_p]:text-pretty [&_p]:text-lg [&_p]:font-normal [&_p]:leading-relaxed [&_p]:tracking-tight [&_p]:sm:text-xl [&_p]:lg:text-2xl [&_p+p]:mt-4"
 			>
 				{#each t.quote.split('\n\n') as paragraph, pi (pi)}
 					<p>{paragraph}</p>
@@ -41,7 +41,7 @@
 					class="size-12 shrink-0 rounded-full border border-primary/40 object-cover"
 				/>
 				<span
-					class="text-[0.9375rem] leading-tight font-semibold tracking-tight text-background"
+					class="text-sm leading-tight font-semibold tracking-tight text-background"
 				>
 					{t.name}
 				</span>

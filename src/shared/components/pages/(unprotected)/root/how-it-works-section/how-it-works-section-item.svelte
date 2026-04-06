@@ -34,17 +34,17 @@
 				: 'min-[720px]:mt-auto'}"
 		>
 			<p
-				class="m-0 text-[0.6rem] font-semibold tracking-[0.18em] text-background/30 uppercase dark:text-foreground/50"
+				class="m-0 text-xs font-semibold tracking-[0.18em] text-background/30 uppercase dark:text-foreground/50"
 			>
 				{step.tag}
 			</p>
 			<h3
-				class="m-0 text-[clamp(1rem,1.8vw,1.25rem)] leading-tight font-semibold tracking-tight text-background dark:text-foreground"
+				class="m-0 text-base leading-tight font-semibold tracking-tight text-background md:text-lg lg:text-xl dark:text-foreground"
 			>
 				{step.title}
 			</h3>
 			<p
-				class="m-0 text-pretty text-[0.9rem] leading-relaxed text-background/50 dark:text-foreground/70"
+				class="m-0 text-pretty text-sm leading-relaxed text-background/50 dark:text-foreground/70"
 			>
 				{step.body}
 			</p>
@@ -55,7 +55,7 @@
 						{step.metric}
 					</span>
 					<span
-						class="text-[0.6875rem] font-medium tracking-[0.08em] text-background/30 uppercase dark:text-foreground/50"
+						class="text-xs font-medium tracking-[0.08em] text-background/30 uppercase dark:text-foreground/50"
 					>
 						{step.metricLabel}
 					</span>

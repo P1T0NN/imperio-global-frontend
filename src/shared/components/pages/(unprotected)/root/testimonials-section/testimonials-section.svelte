@@ -44,18 +44,18 @@
 	<div class="grain pointer-events-none absolute inset-0 z-0" aria-hidden="true"></div>
 
 	<span
-		class="pointer-events-none absolute top-[-0.1em] right-[-0.05em] z-0 select-none text-[clamp(14rem,30vw,26rem)] leading-none font-bold tracking-tighter text-primary/10"
+		class="pointer-events-none absolute top-[-0.1em] right-[-0.05em] z-0 select-none text-9xl leading-none font-bold tracking-tighter text-primary/10"
 		aria-hidden="true"
 		>"</span>
 
 	<div class="relative z-10 mx-auto max-w-[1100px] px-5 sm:px-8 lg:px-10">
 		<header class="mb-[clamp(3rem,7vw,5rem)]">
-			<p class="mb-5 text-[0.6875rem] font-semibold tracking-[0.22em] text-primary uppercase">
+			<p class="mb-5 text-xs font-semibold tracking-[0.22em] text-primary uppercase">
 				In their words
 			</p>
 			<h2
 				id="testimonials-heading"
-				class="m-0 text-balance text-[clamp(2.25rem,5.5vw,4.25rem)] font-semibold leading-[1.08] tracking-tight text-background"
+				class="m-0 text-balance text-4xl font-semibold leading-tight tracking-tight text-background sm:text-5xl lg:text-6xl"
 			>
 				Everyone here started<br />
 				<em class="font-medium text-primary italic">where you are.</em>

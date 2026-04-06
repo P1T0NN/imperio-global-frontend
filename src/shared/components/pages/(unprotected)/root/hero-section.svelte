@@ -52,7 +52,7 @@
 				<div class="space-y-6 max-lg:space-y-5 max-lg:sm:space-y-6">
 					<h1
 						id="hero-heading"
-						class="text-6xl font-semibold tracking-tight text-foreground sm:text-7xl lg:text-7xl min-[1341px]:text-8xl leading-[1.05] max-[480px]:text-5xl"
+						class="text-6xl font-semibold tracking-tight text-foreground sm:text-7xl lg:text-8xl min-[1536px]:text-9xl leading-[1.05] max-[480px]:text-5xl"
 					>
 						{#each headlineLines as line, i (line)}
 							<span
@@ -114,61 +114,34 @@
 	{/if}
 </section>
 
-<!--
-  <sm: stacked (image under copy). sm–lg: row like desktop. lg+: absolute art + scale ramp.
--->
 <style>
-	/* Narrower desktop/laptop → larger art; ultra-wide → your original visual size (scale 1). */
-	@media (min-width: 1024px) {
-		:global(#hero .hero-visual) {
-			height: 140svh;
-			overflow: visible;
-		}
-		:global(#hero .hero-visual img) {
-			transform-origin: top center;
-			transform: scale(1.13);
-			object-position: center top;
-		}
-	}
-	/* lg layout but narrow window (≤1095px): nudge art down vs pure top */
-	@media (min-width: 1024px) and (max-width: 1095px) {
-		:global(#hero .hero-visual img) {
-			object-position: center 8%;
-		}
-	}
-	@media (min-width: 1224px) {
-		:global(#hero .hero-visual img) {
-			transform: scale(1.1);
-		}
-	}
-	@media (min-width: 1424px) {
-		:global(#hero .hero-visual img) {
-			transform: scale(1.07);
-		}
-	}
-	@media (min-width: 1624px) {
-		:global(#hero .hero-visual img) {
-			transform: scale(1.04);
-		}
-	}
-	@media (min-width: 1824px) {
-		:global(#hero .hero-visual img) {
-			transform: scale(1);
-		}
-	}
-
-	/* <sm only: full-width art — much larger on phones */
-	@media (max-width: 639px) {
+	/* ===== PHONES: ≤479px ===== */
+	@media (max-width: 479px) {
 		:global(#hero .hero-visual) {
 			width: 100%;
 			max-width: none;
 			margin-inline: 0;
-			/* clip scaled img so transform does not widen document scroll */
 			overflow: hidden;
-			min-height: clamp(17rem, 78vw, 30rem);
-			max-height: min(58vh, 38rem);
+			min-height: clamp(19rem, 88vw, 34rem);
+			max-height: min(65vh, 42rem);
 		}
+		:global(#hero .hero-visual img) {
+			object-position: center bottom;
+			transform: scale(1.38);
+			transform-origin: center bottom;
+		}
+	}
 
+	/* ===== PHONES: 480–639px ===== */
+	@media (min-width: 480px) and (max-width: 639px) {
+		:global(#hero .hero-visual) {
+			width: 100%;
+			max-width: none;
+			margin-inline: 0;
+			overflow: hidden;
+			min-height: clamp(18rem, 72vw, 32rem);
+			max-height: min(60vh, 40rem);
+		}
 		:global(#hero .hero-visual img) {
 			object-position: center bottom;
 			transform: scale(1.28);
@@ -176,31 +149,29 @@
 		}
 	}
 
-	@media (max-width: 639px) and (min-width: 480px) {
-		:global(#hero .hero-visual) {
-			min-height: clamp(18rem, 72vw, 32rem);
-			max-height: min(60vh, 40rem);
-		}
-	}
-
-	/* very small phones — extra height + scale */
-	@media (max-width: 479px) {
-		:global(#hero .hero-visual) {
-			min-height: clamp(19rem, 88vw, 34rem);
-			max-height: min(65vh, 42rem);
-		}
-
-		:global(#hero .hero-visual img) {
-			transform: scale(1.38);
-		}
-	}
-
-	/* sm–lg: right column bleeds to viewport edge + larger art */
-	@media (min-width: 640px) and (max-width: 1023px) {
+	/* ===== BRIDGE: 640–643px (sm row but keep phone framing) ===== */
+	@media (min-width: 640px) and (max-width: 643px) {
 		:global(#hero) {
 			overflow-x: clip;
 		}
+		:global(#hero .hero-visual) {
+			align-self: center;
+			min-height: clamp(17rem, 78vw, 30rem);
+			max-height: min(58vh, 38rem);
+			overflow: hidden;
+		}
+		:global(#hero .hero-visual img) {
+			object-position: center bottom;
+			transform: scale(1.28);
+			transform-origin: center bottom;
+		}
+	}
 
+	/* ===== TABLETS: 644–799px ===== */
+	@media (min-width: 644px) and (max-width: 799px) {
+		:global(#hero) {
+			overflow-x: clip;
+		}
 		:global(#hero .hero-visual) {
 			align-self: stretch;
 			min-height: min(88svh, 40rem);
@@ -209,47 +180,99 @@
 			width: calc(100% + clamp(2rem, 1.5rem + 4vw, 3.5rem));
 			overflow: visible;
 		}
-
 		:global(#hero .hero-visual img) {
-			object-position: center center;
+			object-position: center 42%;
 			transform: scale(1.1);
 			transform-origin: center center;
 		}
 	}
 
-	/* 640–643: match phone framing so `sm` row does not jump vs ≤639 */
-	@media (min-width: 640px) and (max-width: 643px) {
-		:global(#hero .hero-visual) {
-			align-self: center;
-			min-height: clamp(17rem, 78vw, 30rem);
-			max-height: min(58vh, 38rem);
-			overflow: hidden;
-		}
-
-		:global(#hero .hero-visual img) {
-			object-position: center bottom;
-			transform: scale(1.28);
-			transform-origin: center bottom;
-		}
-	}
-
-	/* ~800–1023: focal nudge for wider sub-lg row */
+	/* ===== TABLETS: 800–1023px ===== */
 	@media (min-width: 800px) and (max-width: 1023px) {
+		:global(#hero) {
+			overflow-x: clip;
+		}
+		:global(#hero .hero-visual) {
+			align-self: stretch;
+			min-height: min(90svh, 44rem);
+			max-width: none;
+			margin-right: clamp(-3.5rem, -1.5rem - 4vw, -2rem);
+			width: calc(100% + clamp(2rem, 1.5rem + 4vw, 3.5rem));
+			overflow: visible;
+		}
 		:global(#hero .hero-visual img) {
 			object-position: center 27%;
+			transform: scale(1.1);
+			transform-origin: center center;
 		}
 	}
 
-	/* ~644–896: shift focal point further toward vertical center (mid-width tablets) */
-	@media (min-width: 644px) and (max-width: 896px) {
-		:global(#hero .hero-visual img) {
-			object-position: center 42%;
+	/* ===== NARROW DESKTOP: 1024–1326px (heading 7xl, not 8xl) ===== */
+	@media (min-width: 1024px) and (max-width: 1326px) {
+		:global(#hero-heading) {
+			font-size: 4.5rem !important;
+			line-height: 1;
 		}
-	}
-
-	@media (min-width: 768px) and (max-width: 1023px) {
 		:global(#hero .hero-visual) {
-			min-height: min(90svh, 44rem);
+			height: 140svh;
+			overflow: visible;
+		}
+		:global(#hero .hero-visual img) {
+			transform-origin: top center;
+			transform: scale(1.13);
+			object-position: center 8%;
+		}
+	}
+
+	/* ===== DESKTOP: 1327–1223px ===== */
+	@media (min-width: 1327px) and (max-width: 1423px) {
+		:global(#hero .hero-visual) {
+			height: 140svh;
+			overflow: visible;
+		}
+		:global(#hero .hero-visual img) {
+			transform-origin: top center;
+			transform: scale(1.1);
+			object-position: center top;
+		}
+	}
+
+	/* ===== DESKTOP: 1424–1623px ===== */
+	@media (min-width: 1424px) and (max-width: 1623px) {
+		:global(#hero .hero-visual) {
+			height: 140svh;
+			overflow: visible;
+		}
+		:global(#hero .hero-visual img) {
+			transform-origin: top center;
+			transform: scale(1.07);
+			object-position: center top;
+		}
+	}
+
+	/* ===== WIDE: 1624–1823px ===== */
+	@media (min-width: 1624px) and (max-width: 1823px) {
+		:global(#hero .hero-visual) {
+			height: 140svh;
+			overflow: visible;
+		}
+		:global(#hero .hero-visual img) {
+			transform-origin: top center;
+			transform: scale(1.04);
+			object-position: center top;
+		}
+	}
+
+	/* ===== ULTRA-WIDE: 1824px+ ===== */
+	@media (min-width: 1824px) {
+		:global(#hero .hero-visual) {
+			height: 140svh;
+			overflow: visible;
+		}
+		:global(#hero .hero-visual img) {
+			transform-origin: top center;
+			transform: scale(1);
+			object-position: center top;
 		}
 	}
 </style>
