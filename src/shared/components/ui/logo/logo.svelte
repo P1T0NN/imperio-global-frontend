@@ -16,7 +16,7 @@
 
 	const logoSrc = $derived(
 		forFooter
-			? '/logo/opt/logo-full-white-1280w.webp'
+			? '/logo/opt/logo-full-1280w.webp'
 			: '/logo/opt/logo-full-1280w.webp',
 	);
 </script>
