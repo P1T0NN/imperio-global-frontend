@@ -1,8 +1,9 @@
 export const COMPANY_DATA = {
 	NAME: 'Imperio Global',
-	EMAIL: 'hello@imperioglobal.com',
+	EMAIL: 'admin@imperioglobal.us',
 	INSTAGRAM_URL: 'https://www.instagram.com/imperioglobal_ny/',
 	COMPANY_URL: 'https://imperioglobal.us/',
+	PHONE_NUMBER: '(934) 229-1887',
 	DOMAIN: 'imperioglobal.us',
 	REGISTERED_STATE: 'New York',
 	REGISTERED_OFFICE: 'New York, NY',

@@ -10,7 +10,6 @@
 		forFooter = false,
 	}: {
 		class?: string;
-		/** Dark footer bar: use the light-on-dark wordmark asset. */
 		forFooter?: boolean;
 	} = $props();
 
