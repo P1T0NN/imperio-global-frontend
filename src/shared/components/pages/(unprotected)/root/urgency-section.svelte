@@ -23,7 +23,7 @@
 		</h2>
 
 		<p class="max-w-xl text-sm leading-relaxed text-primary-foreground/90 sm:text-base">
-			Spots fill fast. We review applications on a rolling basis — don't sit on this.
+			Spots fill fast. We review applications on a rolling basis
 		</p>
 		
 		<Button

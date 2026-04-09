@@ -15,9 +15,8 @@
 	</h2>
 
 	<p class="mt-6 text-base leading-relaxed text-muted-foreground sm:text-lg">
-		We don't need a polished CV or a cover letter. Just tell us a little about yourself and
-		we'll be in touch within 24 hours. The first step is just a conversation — low pressure, no
-		commitment. If it's a fit for both sides, we'll take it from there.
+		Just tell us a little about yourself and
+		we'll be in touch within 24 hours. The first step is just a conversation. If it's a fit for both sides, we'll take it from there.
 	</p>
 	
 	<p class="mt-6 text-base text-muted-foreground sm:text-lg">
