@@ -98,7 +98,7 @@
 				<span class="font-semibold text-primary">want more — and are done waiting for permission to go get it</span>.
 			</p>
 			<p class="mt-5 text-sm text-background/35 sm:text-base">
-				No experience needed. Full training. Real field sales &amp; marketing careers.
+				No experience needed. Full training. Real careers in direct marketing and face-to-face brand work.
 			</p>
 		</div>
 

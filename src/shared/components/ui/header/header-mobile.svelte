@@ -33,7 +33,7 @@
 				onclick={() => (headerClass.menuOpen = false)}
 				class="inline-flex h-11 w-full items-center justify-center rounded-sm bg-primary px-6 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
 			>
-				See If You Qualify
+				Apply now
 			</a>
 		</div>
 	</div>

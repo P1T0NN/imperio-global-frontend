@@ -8,7 +8,9 @@ class HeaderClass {
 export const headerClass = new HeaderClass();
 
 export const mobileLinks = [
-	{ label: 'How it works', href: `/#how-it-works` },
+	{ label: 'About', href: `${PAGE_ENDPOINTS.ABOUT}` },
+	{ label: 'Opportunities', href: `${PAGE_ENDPOINTS.OPPORTUNITIES}` },
 	{ label: 'FAQ', href: `${PAGE_ENDPOINTS.FAQ}` },
 	{ label: 'Contact', href: `${PAGE_ENDPOINTS.CONTACT}` },
 ] as const;
+

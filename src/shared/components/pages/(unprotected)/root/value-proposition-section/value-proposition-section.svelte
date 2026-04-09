@@ -73,7 +73,7 @@
 			<p
 				class="m-0 text-xs font-medium tracking-[0.06em] text-background/30 uppercase"
 			>
-				Ready to see if you qualify?
+				Ready to apply?
 			</p>
 			
 			<Button

@@ -34,7 +34,6 @@
 					<a class="text-background/85 hover:text-primary" href={resolve(PAGE_ENDPOINTS.ROOT)}>Home</a>
 					<a class="text-background/85 hover:text-primary" href={resolve(PAGE_ENDPOINTS.PAIN_POINTS)}>Pain points?</a>
 					<a class="text-background/85 hover:text-primary" href={resolve(PAGE_ENDPOINTS.VALUE_PROPOSITION)}>What we offer</a>
-					<a class="text-background/85 hover:text-primary" href={resolve(PAGE_ENDPOINTS.HOW_IT_WORKS)}>How it works</a>
 					<a class="text-background/85 hover:text-primary" href={resolve(PAGE_ENDPOINTS.TESTIMONIALS)}>Testimonials</a>
 					<a class="text-background/85 hover:text-primary" href={resolve(PAGE_ENDPOINTS.FAQ)}>FAQ</a>
 					<a class="text-background/85 hover:text-primary" href={resolve(PAGE_ENDPOINTS.CONTACT)}>Contact</a>

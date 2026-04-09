@@ -47,7 +47,7 @@
 					href={resolve(PAGE_ENDPOINTS.CONTACT)}
 					class="hidden h-9 items-center justify-center rounded-sm bg-primary px-6 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring sm:inline-flex"
 				>
-					See If You Qualify
+					Apply now
 				</a>
 				<HeaderMobileButton />
 			</div>

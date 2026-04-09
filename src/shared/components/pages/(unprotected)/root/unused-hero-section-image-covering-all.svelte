@@ -34,22 +34,14 @@
 				</h1>
 
 				<p class="text-lg leading-relaxed text-pretty text-muted-foreground sm:text-xl">
-					We train you in field sales and brand representation — so you can earn fast and grow for
-					real.
+					We train you in direct, face-to-face marketing and brand representation — so you can earn fast
+					and grow for real.
 				</p>
 			</div>
 
-			<div class="hero-reveal hero-reveal-delay-90 flex flex-col gap-4 sm:flex-row sm:items-center">
+			<div class="hero-reveal hero-reveal-delay-90">
 				<Button href="#contact" class="h-12 rounded-sm px-8 text-sm font-semibold">
-					See If You Qualify
-				</Button>
-
-				<Button
-					variant="outline"
-					href="#how-it-works"
-					class="h-12 rounded-sm px-8 text-sm font-semibold"
-				>
-					See how it works
+					Apply now
 				</Button>
 			</div>
 
@@ -61,7 +53,7 @@
 		<div class="hero-reveal hero-reveal-delay-50 relative min-h-80 lg:w-1/2">
 			<QualityImage
 				src="/root/hero-image.jpg"
-				alt="Confident Imperio Global team in the field"
+				alt="Confident Imperio Global team doing face-to-face marketing"
 				class="absolute inset-0 h-full w-full object-cover object-[80%_center]"
 				width={960}
 				height={1200}

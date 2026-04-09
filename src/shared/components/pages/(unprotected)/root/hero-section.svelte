@@ -74,24 +74,14 @@
 						class="max-w-xl border-l-2 border-primary/45 pl-4 text-lg leading-relaxed text-pretty text-foreground/80 sm:text-xl max-lg:pl-3 max-lg:text-base max-lg:sm:pl-4 max-lg:sm:text-lg max-lg:md:text-xl"
 						in:fade|global={{ duration: 480, delay: 520, easing: cubicOut }}
 					>
-						We train you in field sales and brand representation — so you can earn fast and grow for real.
+						We train you in direct, face-to-face marketing and brand representation — so you can earn fast and
+						grow for real.
 					</p>
 				</div>
 
-				<div
-					class="flex flex-col gap-3 sm:flex-row sm:items-center"
-					in:fade|global={{ duration: 480, delay: 620, easing: cubicOut }}
-				>
+				<div in:fade|global={{ duration: 480, delay: 620, easing: cubicOut }}>
 					<Button href="#contact" class="h-12 rounded-sm px-8 text-sm font-semibold">
-						See If You Qualify
-					</Button>
-
-					<Button
-						variant="outline"
-						href="#how-it-works"
-						class="h-12 rounded-sm px-8 text-sm font-semibold"
-					>
-						See how it works
+						Apply now
 					</Button>
 				</div>
 			</div>
