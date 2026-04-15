@@ -47,14 +47,14 @@
 	<div class="relative z-10 mx-auto max-w-[1200px] px-5 sm:px-8 lg:px-10">
 		<header class="mb-[clamp(3rem,8vw,5rem)]">
 			<p class="mb-5 text-xs font-semibold tracking-[0.22em] text-primary uppercase">
-				From day one
+				Your package
 			</p>
 			<h2
 				id="value-proposition-heading"
 				class="m-0 text-balance text-4xl font-semibold leading-tight tracking-tight text-background sm:text-5xl lg:text-6xl"
 			>
 				What you get<br />
-				<em class="font-medium text-primary italic">from day one.</em>
+				<em class="font-medium text-primary italic">when you join.</em>
 			</h2>
 		</header>
 

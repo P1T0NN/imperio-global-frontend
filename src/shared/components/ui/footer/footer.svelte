@@ -32,7 +32,7 @@
 
 				<nav class="mt-4 flex flex-col gap-2 text-sm" aria-label="Footer">
 					<a class="text-background/85 hover:text-primary" href={resolve(PAGE_ENDPOINTS.ROOT)}>Home</a>
-					<a class="text-background/85 hover:text-primary" href={resolve(PAGE_ENDPOINTS.PAIN_POINTS)}>Pain points?</a>
+					<a class="text-background/85 hover:text-primary" href={resolve(PAGE_ENDPOINTS.PAIN_POINTS)}>Values</a>
 					<a class="text-background/85 hover:text-primary" href={resolve(PAGE_ENDPOINTS.VALUE_PROPOSITION)}>What we offer</a>
 					<a class="text-background/85 hover:text-primary" href={resolve(PAGE_ENDPOINTS.TESTIMONIALS)}>Testimonials</a>
 					<a class="text-background/85 hover:text-primary" href={resolve(PAGE_ENDPOINTS.FAQ)}>FAQ</a>

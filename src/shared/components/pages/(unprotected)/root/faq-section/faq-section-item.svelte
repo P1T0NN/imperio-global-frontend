@@ -28,7 +28,7 @@
         <AccordionContent
             class="text-sm leading-relaxed text-muted-foreground sm:text-base [&_p]:m-0"
         >
-            <p>{item.answer}</p>
+            <p class="whitespace-pre-line">{item.answer}</p>
         </AccordionContent>
     </AccordionItem>
 {/each}
