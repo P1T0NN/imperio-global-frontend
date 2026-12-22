@@ -4,7 +4,7 @@
 	import { cubicOut } from 'svelte/easing';
 	import { fade, fly } from 'svelte/transition';
 
-	// HOOKS
+	// HOOKSS
 	import { useIntersectionObserver } from '@/shared/hooks/useIntersectionObserver';
 
 	// COMPONENTS
