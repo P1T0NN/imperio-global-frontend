@@ -3,6 +3,7 @@
  * Optimizes images under static and writes responsive WebPs to <dir>/opt/.
  * Targets:
  *   static/root/              → URLs like /root/hero.webp
+ *   static/root/new/          → /root/new/…
  *   static/root/testimonials/ → /root/testimonials/…
  *   static/testimonials/      → /testimonials/…
  * Run: node scripts/optimize-images.mjs
@@ -17,9 +18,10 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const PROJECT_ROOT = join(__dirname, '..');
 const STATIC = join(PROJECT_ROOT, 'static');
 
-/** Matches /root/*, /root/testimonials/*, and /testimonials/* static URLs */
+/** Matches /root/*, /root/new/*, /root/testimonials/*, and /testimonials/* static URLs */
 const INPUT_DIRS = [
 	join(STATIC, 'root'),
+	join(STATIC, 'root', 'new'),
 	join(STATIC, 'root', 'testimonials'),
 	join(STATIC, 'testimonials'),
 ];

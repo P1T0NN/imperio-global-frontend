@@ -22,9 +22,9 @@ export const PAGE_ENDPOINTS = {
 	TERMS_OF_SERVICE: '/terms',
 } as const;
 
-export const ABOUT_IMAGE = '/root/opt/about-company-1280w.webp';
-export const PAIN_POINT_1_IMAGE = '/root/opt/pain-point-1-1280w.webp';
-export const PAIN_POINT_2_IMAGE = '/root/opt/pain-point-2-1280w.webp';
+export const ABOUT_IMAGE = '/root/new/opt/1-1280w.webp';
+export const PAIN_POINT_1_IMAGE = '/root/new/opt/3-1280w.webp';
+export const PAIN_POINT_2_IMAGE = '/root/new/opt/2-1280w.webp';
 export const TESTIMONIALS_1_IMAGE = '/testimonials/opt/maya-testimonial-1280w.webp';
 export const TESTIMONIALS_2_IMAGE = '/testimonials/opt/rasheed-testimonial-1280w.webp';
 export const TESTIMONIALS_3_IMAGE = '/testimonials/opt/muhammednur-testimonial-1280w.webp';

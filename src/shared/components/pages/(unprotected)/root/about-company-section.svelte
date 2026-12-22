@@ -60,7 +60,7 @@
 					<QualityImage
 						src={ABOUT_IMAGE}
 						alt="Imperio Global team"
-						class="absolute inset-0 h-full w-full object-cover"
+						class="absolute inset-0 h-full w-full object-cover object-[50%_25%]"
 						width={1280}
 						height={1600}
 						loading="lazy"
